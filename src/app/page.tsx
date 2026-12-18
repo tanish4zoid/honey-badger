@@ -77,7 +77,7 @@ export default function Home() {
               <Reveal as="h2" className="h-xl">Capabilities</Reveal>
               <Reveal delay={100}><Link href="/capabilities" className="link muted">All capabilities <Arrow /></Link></Reveal>
             </div>
-            <CapList />
+            <CapList linkTo="/capabilities" />
             <div className="photos">
               <Reveal variant="image">
                 <figure>
