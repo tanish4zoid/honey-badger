@@ -95,7 +95,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="white">
+        <section className="white how">
           <div className="container split">
             <Reveal className="label">How we work</Reveal>
             <Reveal as="h2" className="h-lg" delay={80}>One partner across the full equipment lifecycle.</Reveal>

@@ -135,7 +135,8 @@ h1, h2, h3, h4 { font-weight: 400; letter-spacing: -0.035em; line-height: 1.06; 
 .step small { display: block; font-size: 12px; margin-bottom: 20px; }
 .step h3 { font-size: clamp(24px, 2.2vw, 32px); line-height: 1.1; margin-bottom: 16px; }
 .step p { font-size: 15px; line-height: 1.55; color: var(--muted); max-width: 270px; }
-.steps { padding-bottom: 0; margin-bottom: clamp(72px, 8vw, 112px); }
+.steps { padding-bottom: 0; margin-bottom: 0; }
+.how { padding-bottom: clamp(72px, 8vw, 112px); }
 
 /* ---------- why ---------- */
 .why { padding-block: clamp(72px, 8vw, 112px) clamp(72px, 8vw, 112px); }
