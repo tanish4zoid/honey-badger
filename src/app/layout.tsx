@@ -8,7 +8,6 @@ export const metadata: Metadata = {
   title: 'Honey Badger TTPS — Equipment and support for India’s armed forces',
   description:
     'Navigation aids, VHF/UHF communication, drones and the technical services that keep them serviceable, from supply to commissioning.',
-  icons: { icon: '/favicon.svg' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
