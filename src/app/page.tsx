@@ -1,14 +1,10 @@
 import Image from 'next/image'
+import Link from 'next/link'
+import Header from '@/components/Header'
+import Footer from '@/components/Footer'
+import CapList from '@/components/CapList'
 import Faq, { type FaqItem } from '@/components/Faq'
 import Reveal from '@/components/Reveal'
-
-const capabilities = [
-  ['Navigation Aids', 'Supply, installation and commissioning support for navigation aid systems, including projects serving defence aviation requirements.'],
-  ['VHF & UHF Communication', 'Supply, repair and support of static and mobile wireless VHF/UHF communication equipment and systems.'],
-  ['Drone Solutions', 'Procurement support for drones and related equipment, with a focus on suitable technology for defined user requirements.'],
-  ['Technology & Integration', 'Sourcing and coordination of communication systems and associated technologies, including installation and commissioning support.'],
-  ['Repair & Maintenance', 'Technical assistance for wireless communication equipment, helping customers maintain equipment availability and serviceability.'],
-]
 
 const steps = [
   ['Requirement', 'We study the user requirement and operational context before recommending a solution.'],
@@ -38,20 +34,7 @@ const Arrow = () => <span aria-hidden="true">→</span>
 export default function Home() {
   return (
     <>
-      <header className="nav hero-fade">
-        <div className="container nav-inner">
-          <a href="#top" className="brand">
-            <Image src="/images/logo.png" alt="" width={206} height={223} className="brand-logo" priority />
-            <span>Honey Badger TTPS</span>
-          </a>
-          <nav className="nav-links" aria-label="Primary">
-            <a href="#company">Company</a>
-            <a href="#capabilities">Capabilities</a>
-            <a href="#leadership">Leadership</a>
-          </nav>
-          <a href="#contact" className="btn btn-dark btn-sm">Contact us</a>
-        </div>
-      </header>
+      <Header />
 
       <main id="top">
         <section className="hero container">
@@ -67,8 +50,8 @@ export default function Home() {
               Navigation aids, VHF/UHF communication, drones and the technical services that keep them serviceable, from supply to commissioning.
             </p>
             <div className="btn-row">
-              <a href="#capabilities" className="btn btn-dark">Our capabilities</a>
-              <a href="#contact" className="btn btn-outline">Contact</a>
+              <Link href="/capabilities" className="btn btn-dark">Our capabilities</Link>
+              <Link href="/contact" className="btn btn-outline">Contact</Link>
             </div>
           </div>
           <Reveal variant="image" className="hero-img">
@@ -76,34 +59,25 @@ export default function Home() {
           </Reveal>
         </section>
 
-        <section className="container split" id="company">
+        <section className="container split about">
           <Reveal className="label">About us</Reveal>
           <div>
             <Reveal as="p" className="statement">
               Honey Badger TTPS provides technology, equipment and technical support for defence and other demanding operational applications, with a focus on Indian Air Force and wider defence-sector requirements.
             </Reveal>
             <Reveal delay={120}>
-              <a href="#company" className="link">Read more about the company <Arrow /></a>
+              <Link href="/company" className="link">Read more about the company <Arrow /></Link>
             </Reveal>
           </div>
         </section>
 
-        <section className="caps" id="capabilities">
+        <section className="caps">
           <div className="container">
             <div className="caps-head">
               <Reveal as="h2" className="h-xl">Capabilities</Reveal>
-              <Reveal delay={100}><a href="#capabilities" className="link muted">All capabilities <Arrow /></a></Reveal>
+              <Reveal delay={100}><Link href="/capabilities" className="link muted">All capabilities <Arrow /></Link></Reveal>
             </div>
-            <ol className="cap-list">
-              {capabilities.map(([t, d], i) => (
-                <Reveal as="li" variant="line" delay={i * 80} className="cap-row" key={t}>
-                  <span className="num">{String(i + 1).padStart(2, '0')}</span>
-                  <h3>{t}</h3>
-                  <p>{d}</p>
-                  <span className="cap-arrow"><Arrow /></span>
-                </Reveal>
-              ))}
-            </ol>
+            <CapList />
             <div className="photos">
               <Reveal variant="image">
                 <figure>
@@ -137,7 +111,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="container split why" id="leadership">
+        <section className="container split why">
           <Reveal className="label">Why Honey Badger</Reveal>
           <div className="why-grid">
             {why.map(([t, d], i) => (
@@ -165,48 +139,14 @@ export default function Home() {
             <Reveal className="label">FAQ</Reveal>
             <Reveal as="h2" className="h-md" delay={80}>Common questions.</Reveal>
             <Reveal as="p" className="small muted" delay={160}>
-              Can&apos;t find an answer? <a href="#contact" className="ink">Contact our team</a>.
+              Can&apos;t find an answer? <Link href="/contact" className="ink">Contact our team</Link>.
             </Reveal>
           </div>
           <Faq items={faq} />
         </section>
       </main>
 
-      <footer className="dark" id="contact">
-        <div className="container">
-          <div className="cta">
-            <Reveal as="h2" className="h-lg">Have a requirement? Let&apos;s talk.</Reveal>
-            <Reveal delay={120}>
-              <a href="mailto:info@honeybadgerttps.com" className="btn btn-light">Start an enquiry <Arrow /></a>
-            </Reveal>
-          </div>
-          <Reveal variant="line" className="rule" />
-          <Reveal className="foot-cols" delay={100}>
-            <div>
-              <h4>Honey Badger TTPS Pvt Ltd</h4>
-              <p>First Floor, B-128, Sector-2<br />Noida, Uttar Pradesh</p>
-            </div>
-            <div>
-              <h4>Company</h4>
-              <ul>
-                <li><a href="#company">Company</a></li>
-                <li><a href="#capabilities">Capabilities</a></li>
-                <li><a href="#leadership">Leadership</a></li>
-                <li><a href="#company">Credentials</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4>Contact</h4>
-              <p><a href="tel:+918296473184">+91 82964 73184</a><br /><a href="mailto:info@honeybadgerttps.com">info@honeybadgerttps.com*</a></p>
-            </div>
-            <div>
-              <h4>Follow</h4>
-              <p><a href="#">LinkedIn</a><br /><a href="#">X</a></p>
-            </div>
-          </Reveal>
-          <p className="copy">© 2026 Honey Badger TTPS Private Limited</p>
-        </div>
-      </footer>
+      <Footer />
     </>
   )
 }
