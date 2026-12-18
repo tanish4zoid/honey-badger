@@ -265,12 +265,10 @@ h1, h2, h3, h4 { font-weight: 400; letter-spacing: -0.035em; line-height: 1.06; 
 .nav-links a[aria-current='page'] { color: var(--ink); }
 .burger { display: none; width: 44px; height: 44px; border: 0; position: relative; flex: none; margin-right: -10px; }
 .burger span { position: absolute; left: 10px; width: 24px; height: 1.5px; background: var(--ink); transition: transform 0.4s var(--ease), top 0.4s var(--ease), opacity 0.2s; }
-.burger span:nth-child(1) { top: 14px; }
-.burger span:nth-child(2) { top: 21px; }
-.burger span:nth-child(3) { top: 28px; }
+.burger span:nth-child(1) { top: 17px; }
+.burger span:nth-child(2) { top: 25px; }
 .menu-open .burger span:nth-child(1) { top: 21px; transform: rotate(45deg); }
-.menu-open .burger span:nth-child(2) { opacity: 0; }
-.menu-open .burger span:nth-child(3) { top: 21px; transform: rotate(-45deg); }
+.menu-open .burger span:nth-child(2) { top: 21px; transform: rotate(-45deg); }
 .mobile-menu {
   display: none; position: fixed; top: 72px; left: 0; right: 0; bottom: 0; background: var(--bg);
   opacity: 0; visibility: hidden; transform: translateY(-8px);
