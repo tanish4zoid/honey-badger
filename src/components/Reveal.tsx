@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, type CSSProperties, type ElementType, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type CSSProperties, type ElementType, type ReactNode } from 'react'
 
 type Variant = 'up' | 'line' | 'image'
 
@@ -15,6 +15,7 @@ type Props = {
 /** Reveals its content once it scrolls into view (CSS in globals.css does the animating). */
 export default function Reveal({ as: Tag = 'div', variant = 'up', delay = 0, className = '', children }: Props) {
   const ref = useRef<HTMLElement>(null)
+  const [shown, setShown] = useState(false)
 
   useEffect(() => {
     const el = ref.current
@@ -22,7 +23,7 @@ export default function Reveal({ as: Tag = 'div', variant = 'up', delay = 0, cla
     const io = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          el.classList.add('is-in')
+          setShown(true)
           io.disconnect()
         }
       },
@@ -35,7 +36,7 @@ export default function Reveal({ as: Tag = 'div', variant = 'up', delay = 0, cla
   return (
     <Tag
       ref={ref}
-      className={`reveal reveal-${variant} ${className}`.trim()}
+      className={`reveal reveal-${variant}${shown ? ' is-in' : ''} ${className}`.trim()}
       style={{ '--d': `${delay}ms` } as CSSProperties}
     >
       {children}
