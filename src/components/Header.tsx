@@ -47,7 +47,7 @@ export default function Header() {
             aria-controls="mobile-menu"
             onClick={() => setOpen((o) => !o)}
           >
-            <span /><span />
+            <span /><span /><span />
           </button>
         </div>
       </div>
