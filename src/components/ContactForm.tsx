@@ -9,7 +9,7 @@ export default function ContactForm() {
     e.preventDefault()
     const f = new FormData(e.currentTarget)
     const body = `Name: ${f.get('name')}\nOrganisation / Unit: ${f.get('org')}\nEmail: ${f.get('email')}\n\n${f.get('message')}`
-    window.location.href = `mailto:info@honeybadgerttps.com?subject=${encodeURIComponent('Enquiry from ' + f.get('name'))}&body=${encodeURIComponent(body)}`
+    window.location.href = `mailto:info@honeybadgerttps.in?subject=${encodeURIComponent('Enquiry from ' + f.get('name'))}&body=${encodeURIComponent(body)}`
     setSent(true)
   }
 

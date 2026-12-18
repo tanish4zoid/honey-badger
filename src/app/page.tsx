@@ -25,7 +25,7 @@ const faq: FaqItem[] = [
   { q: 'What products and systems do you work with?', a: 'Navigation aids, VHF/UHF communication equipment, drones and associated technologies, along with the technical services that keep them serviceable.' },
   { q: 'Do you only supply equipment, or also install it?', a: 'Both. We support the full lifecycle: supply, installation, commissioning, testing and calibration through to acceptance.' },
   { q: 'Can you repair existing communication equipment?', a: 'Yes. We provide technical assistance for wireless communication equipment to help maintain availability and serviceability.' },
-  { q: 'Is Honey Badger TTPS a registered company?', a: 'Honey Badger TTPS Private Limited is based in Noida, Uttar Pradesh. Contact our team for company credentials.' },
+  { q: 'Is Honey Badger TTPS a registered company?', a: 'Yes. Honey Badger TTPS Private Limited is a registered company, CIN U85220KA2025PTC206211, with offices in Noida and Bangalore.' },
   { q: 'How do I raise an enquiry or requirement?', a: 'Use the “Start an enquiry” button or write to us, and we will study your requirement and operational context first.' },
 ]
 

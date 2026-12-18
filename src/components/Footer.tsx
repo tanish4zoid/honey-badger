@@ -28,7 +28,7 @@ export default function Footer() {
           </div>
           <div>
             <h4>Contact</h4>
-            <p><a href="tel:+918296473184">+91 82964 73184</a><br /><a href="mailto:info@honeybadgerttps.com">info@honeybadgerttps.com*</a></p>
+            <p><a href="tel:+918296473184">+91 82964 73184</a><br /><a href="mailto:info@honeybadgerttps.in">info@honeybadgerttps.in</a></p>
           </div>
           <div>
             <h4>Follow</h4>
