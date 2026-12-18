@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={archivo.variable}>
+    <html lang="en" className={archivo.variable} data-scroll-behavior="smooth">
       <body>
         <noscript>
           <style>{`.reveal,.hero-line>span,.hero-fade{opacity:1!important;transform:none!important}.reveal-line::before{transform:none!important}.reveal-image::after{display:none}`}</style>
