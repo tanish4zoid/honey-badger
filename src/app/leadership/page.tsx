@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Footer from '@/components/Footer'
 import Header from '@/components/Header'
 import PageHead from '@/components/PageHead'
@@ -25,11 +24,6 @@ const people = [
       ]],
     ] as [string, string[]][],
   },
-  {
-    name: 'Mrs Laxmi Chaturvedi',
-    role: 'Co-Founder & Director',
-    bio: 'Leads administration, operations and business development, ensuring dependable delivery and long-term customer relationships. [Placeholder: add background and responsibilities.]',
-  },
 ]
 
 export default function Leadership() {
@@ -41,20 +35,22 @@ export default function Leadership() {
         <section className="container people">
           {people.map((p, i) => (
             <article key={p.name}>
-              <Reveal variant="image" delay={i * 150}>
-                {/* The supplied design uses the same portrait for both — replace the second with the co-founder's photo. */}
-                <Image src="/images/leader0.png" alt={p.name} width={828} height={1017} sizes="(max-width: 800px) 100vw, 624px" />
-              </Reveal>
-              <Reveal delay={i * 150 + 150}>
-                <h2>{p.name}</h2>
-                <span className="role">{p.role}</span>
-                <p>{p.bio}</p>
-                {p.sections?.map(([h, items]) => (
-                  <div className="bio-sec" key={h}>
-                    <h3>{h}</h3>
-                    <ul>{items.map((it) => <li key={it}>{it}</li>)}</ul>
+              <Reveal delay={i * 150}>
+                <div className="bio-grid">
+                  <div className="bio-intro">
+                    <h2>{p.name}</h2>
+                    <span className="role">{p.role}</span>
+                    <p>{p.bio}</p>
                   </div>
-                ))}
+                  <div className="bio-sections">
+                    {p.sections?.map(([h, items]) => (
+                      <div className="bio-sec" key={h}>
+                        <h3>{h}</h3>
+                        <ul>{items.map((it) => <li key={it}>{it}</li>)}</ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
               </Reveal>
             </article>
           ))}
