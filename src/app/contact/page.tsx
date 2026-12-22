@@ -18,7 +18,7 @@ export default function Contact() {
             <div><dt>Phone</dt><dd className="big"><a href="tel:+918296473184">+91 82964 73184</a></dd></div>
             <div><dt>Noida office</dt><dd>First Floor, B-128, Sector-2, Noida, Uttar Pradesh</dd></div>
             <div><dt>Registered office</dt><dd>48#SY NO 1 &amp; 109, Thirumenahali, Village, Yelahanka, Bangalore North, Bangalore-560064, Karnataka</dd></div>
-            <div><dt>Website</dt><dd><a href="https://www.honeybadger.in">www.honeybadger.in</a></dd></div>
+            <div><dt>Website</dt><dd><a href="https://www.honeybadgerttps.in">www.honeybadgerttps.in</a></dd></div>
             <div><dt>CIN</dt><dd>U85220KA2025PTC206211</dd></div>
             <div><dt>Email</dt><dd><a href="mailto:info@honeybadgerttps.in">info@honeybadgerttps.in</a></dd></div>
           </Reveal>
